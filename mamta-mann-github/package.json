@@ -1,0 +1,14 @@
+{
+  "name": "mamta-mann",
+  "version": "1.0.0",
+  "description": "Voice-first postpartum mental-health check-ins for every mother on any phone, in her language, with a human always in the loop.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs",
+    "train": "python3 scripts/train_risk_model.py"
+  }
+}
