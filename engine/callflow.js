@@ -1,5 +1,5 @@
 // The phone conversation as an explicit state machine. The same machine drives the browser phone
-// simulator and real telephony webhooks (engine/exoml.js), so what judges see is what a basic phone gets.
+// simulator and real telephony webhooks (engine/exoml.js), so what the browser shows is what a basic phone gets.
 import { LANGS, LANG_BY_KEY, LANG_MENU, LANG_MENU_EN, QUESTIONS, t, questionPrompt, options, matchSpokenOption, scanText } from './i18n.js';
 
 const GLOBAL_HELP = { '0': 'operator', '9': 'safe_exit', '8': 'change_language', '7': 'withdraw', '*': 'repeat' };
