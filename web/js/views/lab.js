@@ -1,4 +1,4 @@
-// Failure lab: break the system on purpose and watch what it does. Judges can run every drill live.
+// Failure lab: break the system on purpose and watch what it does. Every drill can be run live.
 import { esc, chip } from '../ui.js';
 
 export async function render(root, { api, nav }) {
